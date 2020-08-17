@@ -2,8 +2,6 @@ Welcome to the scp-internal-il2cpp wiki!
 
 How to update offsets:
 
-f_unity_linecast = `48 89 5C 24 10 48 89 74 24 20 57 48 81 EC 90 00 00 00 80 3D ?? ?? ?? ?? 00 41 8B F0`
-^ check visiblity
 
 playerStats update = `40 55 56 57 48 81 EC 80 00 00 00 48 8D 6C 24 20 48 89 9D 80 00 00 00 0F 29 75 50 0F 29 7D 40 48`
 
