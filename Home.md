@@ -2,6 +2,8 @@ Welcome to the scp-internal-il2cpp wiki!
 
 How to update offsets:
 
+Make sure you untick [x] Writable, because AOB would search unwritable-executable functions in .text
+
 
 playerStats update = `40 55 56 57 48 81 EC 80 00 00 00 48 8D 6C 24 20 48 89 9D 80 00 00 00 0F 29 75 50 0F 29 7D 40 48`
 
